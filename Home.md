@@ -27,6 +27,7 @@ estimates how it will perform.
 
 - [Working Principle](Working-Principle)
 - [RX Profiles](RX-Profiles)
+- [Parameters Selection](Parameters-Selection)
 - [Choosing A Rotor And Stator](Choosing-A-Rotor-And-Stator)
 
 ## Design Guide
