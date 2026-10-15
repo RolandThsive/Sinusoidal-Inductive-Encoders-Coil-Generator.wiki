@@ -1,4 +1,4 @@
-# Immediate Next Steps
+# 22. Immediate Next Steps
 
 - **Hardware Testing.** Funds are being collected to order a wide range of coil PCBs and the test
   equipment to measure them.
@@ -11,10 +11,6 @@
 If you can help with boards, equipment or measurements, please see [Licensing](License) for
 contact details.
 
-## Previous
-
-[Glossary](Glossary)
-
-## Next
-
-[Future Upgrades And Planning](Future-Upgrades-And-Planning)
+| Previous | Next |
+|:---|---:|
+| [Glossary](Glossary) | [Future Upgrades And Planning](Future-Upgrades-And-Planning) |
