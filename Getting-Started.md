@@ -65,3 +65,11 @@ break the coils out where you like.
 - Understand the features: [Stator Features](Stator-Features), [Rotor Features](Rotor-Features),
   [Board Features](Board-Features).
 - Check and improve a design: [Suggestive Analysis And Optimization](Suggestive-Analysis-And-Optimization).
+
+## Previous
+
+[Contents](Contents)
+
+## Next
+
+[Web Tool](Web-Tool)

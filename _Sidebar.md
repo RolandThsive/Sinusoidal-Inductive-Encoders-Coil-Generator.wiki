@@ -1,4 +1,4 @@
-**[Home](Home)**
+**[Home](Home)** · **[Contents](Contents)**
 
 **Start Here**
 - [Getting Started](Getting-Started)
@@ -6,16 +6,17 @@
 - [Project Capabilities](Project-Capabilities)
 - [Examples](Examples)
 
-**How It Works**
-- [Working Principle](Working-Principle)
+**Working Principle / Mathematics - Generator**
+- [Induction Encoding - Rotary Working Principle](Working-Principle)
 - [RX Profiles](RX-Profiles)
-- [Parameters Selection](Parameters-Selection)
+- [TX Profiles](TX-Profiles)
 - [Choosing A Rotor And Stator](Choosing-A-Rotor-And-Stator)
 
 **Design Guide**
 - [Stator Features](Stator-Features)
 - [Rotor Features](Rotor-Features)
 - [Board Features](Board-Features)
+- [Quick Guide To Parameters Selections](Quick-Guide-To-Parameters-Selections)
 
 **Reference**
 - [Parameter Reference](Parameter-Reference)
@@ -26,7 +27,6 @@
 - [KiCad Compatibility](KiCad-Compatibility)
 
 **Research And Community**
-- [Theory And References](Theory-And-References)
 - [Glossary](Glossary)
 - [Immediate Next Steps](Immediate-Next-Steps)
 - [Future Upgrades And Planning](Future-Upgrades-And-Planning)

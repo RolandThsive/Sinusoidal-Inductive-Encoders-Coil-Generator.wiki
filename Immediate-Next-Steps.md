@@ -10,3 +10,11 @@
 
 If you can help with boards, equipment or measurements, please see [Licensing](License) for
 contact details.
+
+## Previous
+
+[Glossary](Glossary)
+
+## Next
+
+[Future Upgrades And Planning](Future-Upgrades-And-Planning)
