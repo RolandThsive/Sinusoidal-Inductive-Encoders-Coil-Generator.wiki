@@ -12,19 +12,29 @@
 - [TX Profiles](TX-Profiles)
 - [Choosing A Rotor And Stator](Choosing-A-Rotor-And-Stator)
 
-**Design Guide**
+**Design Guide - Single Generator**
 - [Stator Features](Stator-Features)
 - [Rotor Features](Rotor-Features)
 - [Board Features](Board-Features)
+- [Silkscreen](Silkscreen)
 - [Quick Guide To Parameters Selections](Quick-Guide-To-Parameters-Selections)
 
+**Design Guide - Dual Generator**
+- [Stator Features](Stator-Features-Dual-Generator)
+- [Rotor Features](Rotor-Features-Dual-Generator)
+- [Board Features](Board-Features-Dual-Generator)
+- [Silkscreen](Silkscreen-Dual-Generator)
+- [Quick Guide To Parameters Selections](Quick-Guide-To-Parameters-Selections-Dual-Generator)
+
 **Reference**
-- [Parameter Reference](Parameter-Reference)
+- [Parameter Reference Single Generator](Parameter-Reference-Single-Generator)
+- [Parameter Reference Dual Generator](Parameter-Reference-Dual-Generator)
 - [Checks, Errors And Warnings](Checks-Errors-And-Warnings)
 - [Electrical Estimate](Electrical-Estimate)
 - [Suggestive Analysis And Optimization](Suggestive-Analysis-And-Optimization)
 - [Project Output Organization](Project-Output-Organization)
 - [KiCad Compatibility](KiCad-Compatibility)
+- [Regression Testing](Regression-Testing)
 
 **Research And Community**
 - [Glossary](Glossary)
