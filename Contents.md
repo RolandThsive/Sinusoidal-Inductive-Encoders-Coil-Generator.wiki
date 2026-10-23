@@ -41,6 +41,7 @@ builds two coil sets (a coarse and a fine track) on one board and one rotor with
 - [Electrical Estimate](Electrical-Estimate)
 - [Suggestive Analysis And Optimization](Suggestive-Analysis-And-Optimization)
 - [Project Output Organization](Project-Output-Organization)
+- [Output Pictures](Output-Pictures)
 - [KiCad Compatibility](KiCad-Compatibility)
 - [Regression Testing](Regression-Testing)
 
