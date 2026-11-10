@@ -23,6 +23,7 @@
 - [Stator Features](Stator-Features-Dual-Generator)
 - [Rotor Features](Rotor-Features-Dual-Generator)
 - [Board Features](Board-Features-Dual-Generator)
+- [Dual Layout](Dual-Layout)
 - [Silkscreen](Silkscreen-Dual-Generator)
 - [Quick Guide To Parameters Selections](Quick-Guide-To-Parameters-Selections-Dual-Generator)
 
