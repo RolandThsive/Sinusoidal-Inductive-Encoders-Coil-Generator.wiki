@@ -1,24 +1,24 @@
-# 16. Stator Features - Dual Generator
+# 16. Stator Features - Dual Coil Set Generator
 
-The Dual Generator puts **two complete coil sets on one stator board**: set 1 inside, set 2 outside, each with its
+The Dual Coil Set Generator puts **two complete coil sets on one stator board**: set 1 inside, set 2 outside, each with its
 own RX pair, its own TX ring and its own receiver IC. Set 1 is the coarse, absolute track (1 loop by default) and set
 2 the fine track (16 loops by default): the coarse angle says which period of the fine track the rotor is in, and the
 fine track gives the resolution.
 
-Each set is built by the Single Generator's own code from its own parameter files (`Dual_RX1` / `Dual_TX1` for set 1,
+Each set is built by the Single Coil Set Generator's own code from its own parameter files (`Dual_RX1` / `Dual_TX1` for set 1,
 `Dual_RX2` / `Dual_TX2` for set 2). Everything on the [Stator Features](Stator-Features) page therefore holds for
-each set, with the rules below that every dual board adds. The Dual Generator places the two sets, turns them, merges
-them into one file and checks the gap between them; the Single Generator itself is not changed.
+each set, with the rules below that every dual board adds. The Dual Coil Set Generator places the two sets, turns them, merges
+them into one file and checks the gap between them; the Single Coil Set Generator itself is not changed.
 
-Every picture is drawn from the `.kicad_pcb` files the Dual Generator wrote, with the silkscreen suggestion switched
+Every picture is drawn from the `.kicad_pcb` files the Dual Coil Set Generator wrote, with the silkscreen suggestion switched
 off (`SILKSCREEN_SUGGESTION = False`). Colours show the copper layer only: Top red, Inner-1 green, Inner-2 dark yellow,
 Bottom dark blue. Traces are drawn at their true width. Unless a caption says otherwise the board is the default one:
 bore radius 7.25 mm, outer radius 26.875 mm, RX1 band 8.45 to 11.7 mm, RX2 band 18.0 to 23.9 mm, 4 TX turns per layer
 in both sets, TX pitch 0.35 mm, traces 0.15 mm, vias 0.6 / 0.3 mm.
 
-## 16.1 Each Set Is A Single Generator Board
+## 16.1 Each Set Is A Single Coil Set Generator Board
 
-Each set takes every Single Generator setting: the layer count (`PCB_LAYERS`, once for the board), its RX with or
+Each set takes every Single Coil Set Generator setting: the layer count (`PCB_LAYERS`, once for the board), its RX with or
 without bridging fingers (`RX_TABS`), its TX with any wiring (`"series"`, `"parallel"` or `"single"`), any shape
 (`TX_SHAPE`) and a tail (`TX_TAIL_EXTRA_MM`), and, if it needs them, its own vias and clearance. The defaults build the
 usual dual board: 4 layers, plain RX bands broken out by hand, stepped series TX rings that end one pitch outside their
@@ -31,7 +31,7 @@ always the inner set: an RX1 band outside the RX2 band is an error that says to 
 
 ## 16.2 RX Coils
 
-Each set has the Single Generator's four-phase RX: a SIN pair and a COS pair, every phase with its rising edges on
+Each set has the Single Coil Set Generator's four-phase RX: a SIN pair and a COS pair, every phase with its rising edges on
 `RX_LAYER_A` and its falling edges on `RX_LAYER_B` (by default Top and Inner-1 in both sets). Both sets may use the
 same two layers, because their copper never overlaps radially. The six nets must all have different names (the
 defaults are `SIN_1`, `COS_1`, `TX_1`, `SIN_2`, `COS_2` and `TX_2`); a name used twice is an error, because KiCad
@@ -128,14 +128,14 @@ layer, pitch 0.35 mm, trace 0.15 mm). The inner set follows the same rule.*
 
 ## 16.4 Related Pages
 
-- [Board Features - Dual Generator](Board-Features-Dual-Generator): the layout from the centre out and the checks.
+- [Board Features - Dual Coil Set Generator](Board-Features-Dual-Coil-Set-Generator): the layout from the centre out and the checks.
 - [Dual Layout](Dual-Layout): what you give and what the generator places, all 32 combinations.
-- [Quick Guide To Parameters Selections - Dual Generator](Quick-Guide-To-Parameters-Selections-Dual-Generator): a
+- [Quick Guide To Parameters Selections - Dual Coil Set Generator](Quick-Guide-To-Parameters-Selections-Dual-Coil-Set-Generator): a
   starting point for every setting.
-- [Parameter Reference Dual Generator](Parameter-Reference-Dual-Generator): every dual parameter and its default.
+- [Parameter Reference Dual Coil Set Generator](Parameter-Reference-Dual-Coil-Set-Generator): every dual parameter and its default.
 
 [<img align="right" src="https://raw.githubusercontent.com/RolandThsive/Inductive-Encoder-Sinusoidal-Coil-Generator/main/docs/logo/Logo_1_V2.png" alt="Sinusoidal Coil Generator logo, click to see it spin" width="72">](https://raw.githubusercontent.com/RolandThsive/Inductive-Encoder-Sinusoidal-Coil-Generator/main/docs/logo/Logo_1_V2_rotor_spin_400px.webp)
 
 | Previous | Next |
 |:---|---:|
-| [Quick Guide To Parameters Selections](Quick-Guide-To-Parameters-Selections) | [Rotor Features - Dual Generator](Rotor-Features-Dual-Generator) |
+| [Quick Guide To Parameters Selections](Quick-Guide-To-Parameters-Selections) | [Rotor Features - Dual Coil Set Generator](Rotor-Features-Dual-Coil-Set-Generator) |

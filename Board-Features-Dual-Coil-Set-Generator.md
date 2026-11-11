@@ -1,7 +1,7 @@
-# 18. Board Features - Dual Generator
+# 18. Board Features - Dual Coil Set Generator
 
-The Dual Generator writes one stator board with two coil sets and one rotor disc with two rings. Each set is built,
-turned and checked by the Single Generator's own code; the Dual Generator then puts the two sets on one board, checks
+The Dual Coil Set Generator writes one stator board with two coil sets and one rotor disc with two rings. Each set is built,
+turned and checked by the Single Coil Set Generator's own code; the Dual Coil Set Generator then puts the two sets on one board, checks
 what only a dual board can get wrong (the gap between the sets, the distance between the rotor rings, the two
 oscillators) and writes the files.
 
@@ -16,12 +16,12 @@ oscillators) and writes the files.
 | Gap Between The Sets | Measured on the built copper, from the outermost copper of set 1 to the innermost copper of set 2 |
 | Copper Layers | 4 by default (`PCB_LAYERS`), or 2: each set's RX then runs on Top and Bottom, and no layer is left free for set 1's leads (a warning) |
 | Vias | Through vias (0.6 / 0.3 mm by default), or (`VIA_TYPE = "blind"`) blind vias between the two layers each via joins. A set may have its own via size and type (`Dual_RX1` / `Dual_RX2`). A through via of one set is checked against the other set's copper on every layer |
-| Clearance | Each set gets the Single Generator's own clearance checks, with its own `MIN_CLEARANCE_MM` when its RX file gives one; between the sets the larger one applies. `GENERATOR_MODE`: `"normal"` prints a clearance warning and writes the boards, `"strict"` makes it an error. A short (copper touching copper of another net) is always an error, and so is copper of one set inside the other set's ring |
+| Clearance | Each set gets the Single Coil Set Generator's own clearance checks, with its own `MIN_CLEARANCE_MM` when its RX file gives one; between the sets the larger one applies. `GENERATOR_MODE`: `"normal"` prints a clearance warning and writes the boards, `"strict"` makes it an error. A short (copper touching copper of another net) is always an error, and so is copper of one set inside the other set's ring |
 | TX Ends | Each set is turned so that its TX ends sit at its own angle: `TERMINAL_1_DEG` (180°, the left) and `TERMINAL_2_DEG` (0°, the right) |
 | RX Fingers, TX Tails | None by default: both RX rings are plain bands and each TX ring ends one pitch outside its last turn. Either set may have fingers (`RX_TABS`) and a tail (`TX_TAIL_EXTRA_MM`); set 1's push set 2 outwards, set 2's push the outline out |
 | Title Block | Title `Dual stator <loops 1>x<loops 2> loops`. One comment line per set (loops, RX band, SIN / COS nets, rising and falling layers, TX net, wiring, turns per layer and the angle its ends sit at), then the radii and the measured gap, the trace widths and the layer count. The rotor's title block names the sectors, metal fraction and radii of each ring |
 | Page Size | Chosen automatically, as on a single board, so the title block never overlaps the board |
-| Silkscreen | A lead-cutting suggestion for both sets, drawn on `F.SilkS` and `B.SilkS` as the last step (see [Silkscreen - Dual Generator](Silkscreen-Dual-Generator)). No pads are created |
+| Silkscreen | A lead-cutting suggestion for both sets, drawn on `F.SilkS` and `B.SilkS` as the last step (see [Silkscreen - Dual Coil Set Generator](Silkscreen-Dual-Coil-Set-Generator)). No pads are created |
 | Stack-Up | One air gap (`AIR_GAP_MM`, 1.0 mm) and one board thickness (`PCB_THICKNESS_MM`, 3.2 mm by default) for both sets |
 
 ## 18.2 Layers
@@ -47,10 +47,10 @@ bore | RX1 band | TX1 ring | TRACK_GAP_MM | RX2 band | TX2 ring | outline
 
 - The bore sits `INNER_EDGE_INSET_MM` (1.2 mm) inside the RX1 band, so the RX1 inner-tip vias sit on the band start.
 - Each TX ring starts `TX_OFFSET_MM` outside its RX band and ends one pitch outside its last turn, where the two TX ends
-  sit. Its room comes from the Single Generator's own TX ring formula and is verified on the built copper.
+  sit. Its room comes from the Single Coil Set Generator's own TX ring formula and is verified on the built copper.
 - The gap is the copper-free ring from the outermost copper of set 1 (its TX1 ring ends, half a trace past one pitch
   outside the last turn) to the innermost copper of set 2: its inner-tip vias, or half an RX trace inside the RX2 band
-  start, whichever reaches farther in. The vias are taken where the Single Generator's RX builder puts them: on the
+  start, whichever reaches farther in. The vias are taken where the Single Coil Set Generator's RX builder puts them: on the
   band start at `RX_VIA_ELECTRICAL_DEG` = 90, a little inside the band at any other angle (on the curve at the node
   nearest that angle). So a placed band keeps exactly the gap, whatever the via angle.
 - The outline leaves at least `OUTER_EDGE_OFFSET_MM` (2.0 mm) past the RX2 band and `OUTER_EDGE_TAIL_MARGIN_MM` (0.7 mm)
@@ -66,7 +66,7 @@ bore | RX1 band | TX1 ring | TRACK_GAP_MM | RX2 band | TX2 ring | outline
 *Dual Board 1. The default board measured on the written files. Each stator bar is the copper of one coil (traces with
 their width, vias with their diameter), grey because each coil spans two layers; the rotor bars are the two rings,
 red because the rotor copper is on Top. The arrows are the gap between the sets
-(3.725 mm) and the three rotor distances of [Rotor Features - Dual Generator](Rotor-Features-Dual-Generator#173-distances-between-the-rings).*
+(3.725 mm) and the three rotor distances of [Rotor Features - Dual Coil Set Generator](Rotor-Features-Dual-Coil-Set-Generator#173-distances-between-the-rings).*
 
 The gap is **not** what isolates the two sets. A balanced RX band sees no net flux from a round TX ring, however close.
 The residual coupling from TX1 into RX2 comes from asymmetry (the TX ends, the vias, layer misregistration) and falls
@@ -95,7 +95,7 @@ coupling k below 0.3.
 
 ## 18.5 Checks On The Finished Boards
 
-On top of the Single Generator's checks for each set, the Dual Generator checks:
+On top of the Single Coil Set Generator's checks for each set, the Dual Coil Set Generator checks:
 
 - **The gap between the sets**, on the built copper. Less than `TRACK_GAP_MM`, or `MIN_CLEARANCE_MM` when that is `None`,
   is an error that says how far to move the RX2 band out.
@@ -106,10 +106,10 @@ On top of the Single Generator's checks for each set, the Dual Generator checks:
 - **The electrical estimate**, for each set against its own IC (`Dual_IC1_Parameters.py`, `Dual_IC2_Parameters.py`). See
   [Electrical Estimate](Electrical-Estimate).
 
-Every message is listed in [Checks, Errors And Warnings](Checks-Errors-And-Warnings#246-dual-generator).
+Every message is listed in [Checks, Errors And Warnings](Checks-Errors-And-Warnings#246-dual-coil-set-generator).
 
 [<img align="right" src="https://raw.githubusercontent.com/RolandThsive/Inductive-Encoder-Sinusoidal-Coil-Generator/main/docs/logo/Logo_1_V2.png" alt="Sinusoidal Coil Generator logo, click to see it spin" width="72">](https://raw.githubusercontent.com/RolandThsive/Inductive-Encoder-Sinusoidal-Coil-Generator/main/docs/logo/Logo_1_V2_rotor_spin_400px.webp)
 
 | Previous | Next |
 |:---|---:|
-| [Rotor Features - Dual Generator](Rotor-Features-Dual-Generator) | [Dual Layout](Dual-Layout) |
+| [Rotor Features - Dual Coil Set Generator](Rotor-Features-Dual-Coil-Set-Generator) | [Dual Layout](Dual-Layout) |

@@ -1,7 +1,7 @@
-# 17. Rotor Features - Dual Generator
+# 17. Rotor Features - Dual Coil Set Generator
 
 The dual rotor is **one disc with two rings of copper sectors**: ring 1 faces set 1 (the inner, coarse set) and ring 2
-faces set 2 (the outer, fine set). Each ring is built by the Single Generator's own rotor code from its own file
+faces set 2 (the outer, fine set). Each ring is built by the Single Coil Set Generator's own rotor code from its own file
 (`Dual_Rotor1_Parameters.py`, `Dual_Rotor2_Parameters.py`), so the parameters on the [Rotor Features](Rotor-Features)
 page hold for each ring. The disc itself (`ROTOR_MODE`, its bore and outline, its thickness, the arc resolution and the
 solder mask) is set once, in `Dual_Board_Parameters.py`. Mount the copper side towards the stator.
@@ -31,7 +31,7 @@ patterns have their zero at different angles. `ROTOR_START_ANGLE_ZERO` says wher
 | `ROTOR_START_ANGLE_ZERO` | Meaning |
 |---|---|
 | `"rx_zero"` (default) | From its own set's RX pattern zero: the generator adds the angle the set was turned by, so both rings start at their own set's zero and the coarse and the fine track read 0 at the same shaft angle. This is what the coarse-to-fine decision needs; the firmware calibrates the residual |
-| `"board"` | From the board's +x axis, as the Single Generator measures it; the turn of each set is not added. `Parameters.txt` prints each set's zero, so you can add it by hand |
+| `"board"` | From the board's +x axis, as the Single Coil Set Generator measures it; the turn of each set is not added. `Parameters.txt` prints each set's zero, so you can add it by hand |
 
 Keep both rings' start angles equal (0 by default): a shift between the coarse and the fine track uses up part of the
 ±180 / `LOOPS` of set 2 degrees that the coarse-to-fine decision tolerates.
@@ -83,11 +83,11 @@ per turn, which a 1-loop RX rejects by symmetry, so it may come closer than ring
 On the default board, measured on the written files: the rings are 5.80 mm apart, ring 1 ends 6.00 mm inside the RX2
 copper, and ring 2 starts 5.50 mm outside the RX1 copper. The generator also warns when ring 1 reaches past the TX1 ring
 into the gap or over set 2's copper, and when ring 2 reaches in over set 1. The
-[Board Features - Dual Generator](Board-Features-Dual-Generator#183-the-layout-from-the-centre-out) page shows these
+[Board Features - Dual Coil Set Generator](Board-Features-Dual-Coil-Set-Generator#183-the-layout-from-the-centre-out) page shows these
 distances on a drawing.
 
 [<img align="right" src="https://raw.githubusercontent.com/RolandThsive/Inductive-Encoder-Sinusoidal-Coil-Generator/main/docs/logo/Logo_1_V2.png" alt="Sinusoidal Coil Generator logo, click to see it spin" width="72">](https://raw.githubusercontent.com/RolandThsive/Inductive-Encoder-Sinusoidal-Coil-Generator/main/docs/logo/Logo_1_V2_rotor_spin_400px.webp)
 
 | Previous | Next |
 |:---|---:|
-| [Stator Features - Dual Generator](Stator-Features-Dual-Generator) | [Board Features - Dual Generator](Board-Features-Dual-Generator) |
+| [Stator Features - Dual Coil Set Generator](Stator-Features-Dual-Coil-Set-Generator) | [Board Features - Dual Coil Set Generator](Board-Features-Dual-Coil-Set-Generator) |

@@ -1,7 +1,7 @@
 # 2. Contents
 
-All pages of this wiki, in reading order. The Single Generator builds one coil set on a board; the Dual Generator
-builds two coil sets (a coarse and a fine track) on one board and one rotor with two rings.
+All pages of this wiki, in reading order. The Single Coil Set Generator builds one coil set on a board; the Dual Coil
+Set Generator builds two coil sets (a coarse and a fine track) on one board and one rotor with two rings.
 
 ## 2.1 Start Here
 
@@ -17,7 +17,7 @@ builds two coil sets (a coarse and a fine track) on one board and one rotor with
 - [TX Profiles](TX-Profiles)
 - [Choosing A Rotor And Stator](Choosing-A-Rotor-And-Stator)
 
-## 2.3 Design Guide - Single Generator
+## 2.3 Design Guide - Single Coil Set Generator
 
 - [Stator Features](Stator-Features)
 - [Rotor Features](Rotor-Features)
@@ -25,19 +25,19 @@ builds two coil sets (a coarse and a fine track) on one board and one rotor with
 - [Silkscreen](Silkscreen)
 - [Quick Guide To Parameters Selections](Quick-Guide-To-Parameters-Selections)
 
-## 2.4 Design Guide - Dual Generator
+## 2.4 Design Guide - Dual Coil Set Generator
 
-- [Stator Features](Stator-Features-Dual-Generator)
-- [Rotor Features](Rotor-Features-Dual-Generator)
-- [Board Features](Board-Features-Dual-Generator)
+- [Stator Features](Stator-Features-Dual-Coil-Set-Generator)
+- [Rotor Features](Rotor-Features-Dual-Coil-Set-Generator)
+- [Board Features](Board-Features-Dual-Coil-Set-Generator)
 - [Dual Layout](Dual-Layout)
-- [Silkscreen](Silkscreen-Dual-Generator)
-- [Quick Guide To Parameters Selections](Quick-Guide-To-Parameters-Selections-Dual-Generator)
+- [Silkscreen](Silkscreen-Dual-Coil-Set-Generator)
+- [Quick Guide To Parameters Selections](Quick-Guide-To-Parameters-Selections-Dual-Coil-Set-Generator)
 
 ## 2.5 Reference
 
-- [Parameter Reference Single Generator](Parameter-Reference-Single-Generator)
-- [Parameter Reference Dual Generator](Parameter-Reference-Dual-Generator)
+- [Parameter Reference Single Coil Set Generator](Parameter-Reference-Single-Coil-Set-Generator)
+- [Parameter Reference Dual Coil Set Generator](Parameter-Reference-Dual-Coil-Set-Generator)
 - [Checks, Errors And Warnings](Checks-Errors-And-Warnings)
 - [Electrical Estimate](Electrical-Estimate)
 - [Suggestive Analysis And Optimization](Suggestive-Analysis-And-Optimization)

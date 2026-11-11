@@ -1,4 +1,4 @@
-# 20. Silkscreen - Dual Generator
+# 20. Silkscreen - Dual Coil Set Generator
 
 A dual board has six coils to break out: the SIN and COS coils and the TX ring of each set. None of them has terminals.
 Every RX coil is one closed loop, and the two ends of each series TX ring lie on top of each other one pitch outside its
@@ -8,7 +8,7 @@ side of the cut, extend each TX end to a via of its own, and route from those vi
 As on a single board, the last step of the run draws a **suggestion for these cuts on the silkscreen** of the finished
 `Stator.kicad_pcb`, for both sets. The silkscreen is there for **guidance only**: it shows where the vias of each break
 have room on every layer, next to each set's TX ends, so all leads of a set come together. It changes no copper; the
-marks are drawings on `F.SilkS` and `B.SilkS` that you may follow, move or delete. The step is the Single Generator's
+marks are drawings on `F.SilkS` and `B.SilkS` that you may follow, move or delete. The step is the Single Coil Set Generator's
 own `LeadCutting_SilkscreenSuggestion.py`, run on each set; `Dual_LeadCutting_SilkscreenSuggestion.py` only hands it
 the two sets and the dual settings. The [Silkscreen](Silkscreen) page describes how the search works.
 
@@ -21,14 +21,14 @@ the two sets and the dual settings. The [Silkscreen](Silkscreen) page describes 
 | RX coils of set 2 | As set 1 | `SIN2_1`, `SIN2_2`, `COS2_1`, `COS2_2` |
 | TX ring of set 2 | As set 1 | `TX2_1 TOP`, `TX2_2 IN2` |
 
-![Silkscreen Dual 1: Lead-Cutting Suggestion On A Dual Generator Board](https://raw.githubusercontent.com/RolandThsive/Inductive-Encoder-Sinusoidal-Coil-Generator/main/docs/images/silkscreen_dual_zoom.png)
+![Silkscreen Dual 1: Lead-Cutting Suggestion On A Dual Coil Set Generator Board](https://raw.githubusercontent.com/RolandThsive/Inductive-Encoder-Sinusoidal-Coil-Generator/main/docs/images/silkscreen_dual_zoom.png)
 
 *Silkscreen Dual 1. The suggestion as written into `Stator.kicad_pcb` on the default dual board (inner set 1 loop with its
 TX ends at 180°, outer set 16 loops with its TX ends at 0°). Top row: the top view with `F.SilkS`: the whole board, then
 set 1 and set 2 enlarged. Bottom row: the bottom view, mirrored, with `B.SilkS` and the copper seen through. RX: cut the
 trace between the two dots, one via per dot. TX: extend each end along the dashed line to its dot.*
 
-## 20.2 What Differs From The Single Generator
+## 20.2 What Differs From The Single Coil Set Generator
 
 - **Two searches, one per set.** Each set's breaks are looked for within `SILKSCREEN_SEARCH_SPAN_DEG` (30°) of that set's
   own terminal angle, `TERMINAL_1_DEG` or `TERMINAL_2_DEG`, where its TX ends are.
@@ -50,19 +50,19 @@ TX2 (TX_2): both ends at (126.1, 100) (r = 26.10 mm, 0.0 deg), Top and In2; exte
 ```
 
 Route set 1's leads out across set 2 on the free Bottom layer (see
-[Board Features - Dual Generator](Board-Features-Dual-Generator#182-layers)).
+[Board Features - Dual Coil Set Generator](Board-Features-Dual-Coil-Set-Generator#182-layers)).
 
 ## 20.3 Settings
 
-The settings are in `Dual Generator/Parameters/Dual_SilkScreenSuggestion_Parameters.py`. They have the same names, defaults
-and ranges as the Single Generator's (see
-[Parameter Reference Single Generator](Parameter-Reference-Single-Generator#226-silkscreen-suggestion-silkscreensuggestion_parameterspy)),
+The settings are in `Generators/Dual Coil Set Generator/Parameters/Dual_SilkScreenSuggestion_Parameters.py`. They have the same names, defaults
+and ranges as the Single Coil Set Generator's (see
+[Parameter Reference Single Coil Set Generator](Parameter-Reference-Single-Coil-Set-Generator#226-silkscreen-suggestion-silkscreensuggestion_parameterspy)),
 except `SILKSCREEN_BREAK_LAYERS` (`["F.Cu", "In1.Cu"]`). `SILKSCREEN_SUGGESTION = False` leaves the stator file
-without silkscreen; every picture on the other Dual Generator pages is made that way. The step never stops a
+without silkscreen; every picture on the other Dual Coil Set Generator pages is made that way. The step never stops a
 generation: a wrong value falls back to its default with a warning.
 
 [<img align="right" src="https://raw.githubusercontent.com/RolandThsive/Inductive-Encoder-Sinusoidal-Coil-Generator/main/docs/logo/Logo_1_V2.png" alt="Sinusoidal Coil Generator logo, click to see it spin" width="72">](https://raw.githubusercontent.com/RolandThsive/Inductive-Encoder-Sinusoidal-Coil-Generator/main/docs/logo/Logo_1_V2_rotor_spin_400px.webp)
 
 | Previous | Next |
 |:---|---:|
-| [Dual Layout](Dual-Layout) | [Quick Guide To Parameters Selections - Dual Generator](Quick-Guide-To-Parameters-Selections-Dual-Generator) |
+| [Dual Layout](Dual-Layout) | [Quick Guide To Parameters Selections - Dual Coil Set Generator](Quick-Guide-To-Parameters-Selections-Dual-Coil-Set-Generator) |

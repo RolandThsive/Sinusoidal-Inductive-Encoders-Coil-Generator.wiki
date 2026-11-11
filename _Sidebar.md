@@ -12,24 +12,24 @@
 - [TX Profiles](TX-Profiles)
 - [Choosing A Rotor And Stator](Choosing-A-Rotor-And-Stator)
 
-**Design Guide - Single Generator**
+**Design Guide - Single Coil Set Generator**
 - [Stator Features](Stator-Features)
 - [Rotor Features](Rotor-Features)
 - [Board Features](Board-Features)
 - [Silkscreen](Silkscreen)
 - [Quick Guide To Parameters Selections](Quick-Guide-To-Parameters-Selections)
 
-**Design Guide - Dual Generator**
-- [Stator Features](Stator-Features-Dual-Generator)
-- [Rotor Features](Rotor-Features-Dual-Generator)
-- [Board Features](Board-Features-Dual-Generator)
+**Design Guide - Dual Coil Set Generator**
+- [Stator Features](Stator-Features-Dual-Coil-Set-Generator)
+- [Rotor Features](Rotor-Features-Dual-Coil-Set-Generator)
+- [Board Features](Board-Features-Dual-Coil-Set-Generator)
 - [Dual Layout](Dual-Layout)
-- [Silkscreen](Silkscreen-Dual-Generator)
-- [Quick Guide To Parameters Selections](Quick-Guide-To-Parameters-Selections-Dual-Generator)
+- [Silkscreen](Silkscreen-Dual-Coil-Set-Generator)
+- [Quick Guide To Parameters Selections](Quick-Guide-To-Parameters-Selections-Dual-Coil-Set-Generator)
 
 **Reference**
-- [Parameter Reference Single Generator](Parameter-Reference-Single-Generator)
-- [Parameter Reference Dual Generator](Parameter-Reference-Dual-Generator)
+- [Parameter Reference Single Coil Set Generator](Parameter-Reference-Single-Coil-Set-Generator)
+- [Parameter Reference Dual Coil Set Generator](Parameter-Reference-Dual-Coil-Set-Generator)
 - [Checks, Errors And Warnings](Checks-Errors-And-Warnings)
 - [Electrical Estimate](Electrical-Estimate)
 - [Suggestive Analysis And Optimization](Suggestive-Analysis-And-Optimization)

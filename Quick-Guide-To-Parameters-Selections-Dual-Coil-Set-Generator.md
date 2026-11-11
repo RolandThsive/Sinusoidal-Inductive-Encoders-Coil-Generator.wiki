@@ -1,12 +1,12 @@
-# 21. Quick Guide To Parameters Selections - Dual Generator
+# 21. Quick Guide To Parameters Selections - Dual Coil Set Generator
 
 A dual board is two coil sets on one board, so before it is built the generator decides where each sits: the two RX
 bands, the two board edges and the gap between the sets. You give what you know and the generator places the rest;
 there is no mode to choose. This page shows what to give, the two settings that only some layouts use (`BAND_SPLIT`
-when no band is given, `TRACK_GAP_MM`), and a starting point for the rest. Every picture is a run of the Dual Generator
+when no band is given, `TRACK_GAP_MM`), and a starting point for the rest. Every picture is a run of the Dual Coil Set Generator
 with only the named settings changed, silkscreen off; colour shows the copper layer (Top red, Inner-1 green, Inner-2
 dark yellow). Each parameter is described in full in the
-[Parameter Reference Dual Generator](Parameter-Reference-Dual-Generator).
+[Parameter Reference Dual Coil Set Generator](Parameter-Reference-Dual-Coil-Set-Generator).
 
 ## 21.1 What You Give
 
@@ -19,7 +19,7 @@ gap (`TRACK_GAP_MM`). The generator places what is not given by four rules:
 |---|---|
 | The gap | `TRACK_GAP_MM`, or the larger of the two sets' `MIN_CLEARANCE_MM` when it is `None`. A band the generator places sits exactly that far from the other set; when you give both bands, the gap between them must be at least that |
 | A band you leave out | Placed across the gap from the band you give: RX2 outwards, RX1 inwards. It runs to the board edge on its side when you give that edge, and is as wide as the other band when you do not |
-| An edge you leave out | Follows from its band, as in the Single Generator: the bore is the RX1 band start less `INNER_EDGE_INSET_MM`, the outline the RX2 band end plus the TX2 ring and the margins. An edge you give is used as given and checked |
+| An edge you leave out | Follows from its band, as in the Single Coil Set Generator: the bore is the RX1 band start less `INNER_EDGE_INSET_MM`, the outline the RX2 band end plus the TX2 ring and the margins. An edge you give is used as given and checked |
 | No band at all | Needs both edges: both bands are fitted between them, and `BAND_SPLIT` shares the width |
 
 Of the 32 combinations, 26 build. The other 6 give no band and at most one edge, so there is nothing to size a band
@@ -57,7 +57,7 @@ ERROR   INSIDE_RADIUS_MM conflicts with OUTSIDE_RADIUS_MM, RX_R_BASE_MM, RX_A_MM
 ```
 
 A combination that builds can still be refused for a real reason, and the message names what to change: a given
-outline that leaves a placed band no room, a placed RX1 band that would push the bore to zero, or a set the Single
+outline that leaves a placed band no room, a placed RX1 band that would push the bore to zero, or a set the Single Coil Set
 Generator refuses. When a band fitted to an edge comes out too narrow for its vias, a hint names the edge to move. A
 parameter file from before that still has `DUAL_MODE` gets a warning that it is no longer used, and builds as before.
 
@@ -100,7 +100,7 @@ across the gap with the same half width (1.625 mm), and the outline follows it: 
 The gap does not isolate the two sets electrically: a balanced RX band sees no net flux from a round TX ring, however
 close, and what is left falls only slowly with distance. Keep the gap for the copper clearance and the solder mask. What
 keeps the fine track clean is the distance from ring 1 of the rotor to the RX2 band, `ROTOR_1_TO_RX2_MM` (see
-[Rotor Features - Dual Generator](Rotor-Features-Dual-Generator#173-distances-between-the-rings)). The rotor needs
+[Rotor Features - Dual Coil Set Generator](Rotor-Features-Dual-Coil-Set-Generator#173-distances-between-the-rings)). The rotor needs
 room too: `ROTOR_TRACK_GAP_MM` (2 mm) must stay bare between the two rings, so a very small gap between the sets can
 make the rotor the limit.
 
@@ -120,7 +120,7 @@ thing at a time:
 | Vias and clearance | 0.6 / 0.3 mm, 0.15 mm | Leave room in the inner set's tight TX ring |
 | Board thickness | 3.2 mm | |
 
-Check before generating, then generate, from the `Dual Generator` folder:
+Check before generating, then generate, from the `Generators/Dual Coil Set Generator` folder:
 
 ```bash
 python Dual_Generator/Checks/Dual_CheckParameters.py
@@ -131,11 +131,11 @@ python Dual_Generator/Run/Dual_RunCoilGenerator.py
 
 - [Quick Guide To Parameters Selections](Quick-Guide-To-Parameters-Selections): the band, TX and rotor choices of each
   set, which hold for each set of a dual board too, the RX fingers and the TX tail included.
-- [Board Features - Dual Generator](Board-Features-Dual-Generator): the layout and the checks.
+- [Board Features - Dual Coil Set Generator](Board-Features-Dual-Coil-Set-Generator): the layout and the checks.
 - [Choosing A Rotor And Stator](Choosing-A-Rotor-And-Stator): coarse and fine tracks.
 
 [<img align="right" src="https://raw.githubusercontent.com/RolandThsive/Inductive-Encoder-Sinusoidal-Coil-Generator/main/docs/logo/Logo_1_V2.png" alt="Sinusoidal Coil Generator logo, click to see it spin" width="72">](https://raw.githubusercontent.com/RolandThsive/Inductive-Encoder-Sinusoidal-Coil-Generator/main/docs/logo/Logo_1_V2_rotor_spin_400px.webp)
 
 | Previous | Next |
 |:---|---:|
-| [Silkscreen - Dual Generator](Silkscreen-Dual-Generator) | [Parameter Reference Single Generator](Parameter-Reference-Single-Generator) |
+| [Silkscreen - Dual Coil Set Generator](Silkscreen-Dual-Coil-Set-Generator) | [Parameter Reference Single Coil Set Generator](Parameter-Reference-Single-Coil-Set-Generator) |
